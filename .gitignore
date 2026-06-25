@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+*.tsbuildinfo
+
+# AI Agent Skills
+.agents/
+.claude/
+.agent/
+.agents-temp/
+skills-lock.json
